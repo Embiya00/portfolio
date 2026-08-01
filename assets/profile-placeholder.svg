@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420" width="420" height="420" role="img" aria-label="Yer tutucu profil görseli">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B0E17"/>
+      <stop offset="1" stop-color="#05060A"/>
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7C5CFF"/>
+      <stop offset="0.55" stop-color="#FF4FCB"/>
+      <stop offset="1" stop-color="#33E6E6"/>
+    </linearGradient>
+    <linearGradient id="figGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8A90A6"/>
+      <stop offset="1" stop-color="#5B6178"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="420" height="420" fill="url(#bgGrad)"/>
+
+  <!-- subtle grid pattern -->
+  <g stroke="#ffffff" stroke-opacity="0.035" stroke-width="1">
+    <line x1="0" y1="105" x2="420" y2="105"/>
+    <line x1="0" y1="210" x2="420" y2="210"/>
+    <line x1="0" y1="315" x2="420" y2="315"/>
+    <line x1="105" y1="0" x2="105" y2="420"/>
+    <line x1="210" y1="0" x2="210" y2="420"/>
+    <line x1="315" y1="0" x2="315" y2="420"/>
+  </g>
+
+  <circle cx="210" cy="210" r="204" fill="none" stroke="url(#ringGrad)" stroke-width="3" opacity="0.55"/>
+
+  <!-- simple person silhouette -->
+  <circle cx="210" cy="168" r="62" fill="url(#figGrad)" opacity="0.9"/>
+  <path d="M84 366c8-70 62-116 126-116s118 46 126 116c-40 30-88 46-126 46s-86-16-126-46z" fill="url(#figGrad)" opacity="0.9"/>
+
+  <text x="210" y="400" font-family="'JetBrains Mono', monospace" font-size="13" fill="#5B6178" text-anchor="middle">fotoğrafınızı buraya ekleyin</text>
+</svg>
