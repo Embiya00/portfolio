@@ -1,7 +1,7 @@
 # Kişisel Portfolyo Sitesi
 
 Saf HTML / CSS / JavaScript ile yazıldı. Derleme aracı (build tool) veya framework
-gerektirmez — dosyaları bir sunucuya atman yeterli. 3D animasyon için **Three.js**
+gerektirmez. 3D animasyon için **Three.js**
 kullanıldı ve proje içine yerel olarak gömüldü (`js/vendor/`).
 
 ## 📁 Dosya yapısı
