@@ -2,8 +2,7 @@
 
 Saf HTML / CSS / JavaScript ile yazıldı. Derleme aracı (build tool) veya framework
 gerektirmez — dosyaları bir sunucuya atman yeterli. 3D animasyon için **Three.js**
-kullanıldı ve proje içine yerel olarak gömüldü (`js/vendor/`), yani sitenin çalışması
-için dışarıdan hiçbir CDN'e ihtiyaç yok (Google Fonts hariç — istersen onu da kaldırabilirsin).
+kullanıldı ve proje içine yerel olarak gömüldü (`js/vendor/`).
 
 ## 📁 Dosya yapısı
 
